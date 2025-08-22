@@ -1,0 +1,31 @@
+body{
+        background-color: black;
+      }
+      button{
+        border: none;
+        padding: 14px 20px;
+        margin-right: 5px;
+        border-radius: 30px;
+        background-color: rgb(80, 80, 80);
+        color: white;
+        font-size: 17px;
+      }
+      .so{
+        padding-right: 22px;
+        padding-left: 22px;
+      }
+      .clear{
+        padding:13px 7px 13px 7px;
+        border-radius: 200px;
+        font-size: 13px;
+      }
+      #buttons{
+        background-color: orange;
+        color: white;
+        font-weight: bold;
+      }
+      .js-calculation{
+        color: white;
+        font-size: 30px;
+        font-family: Arial;
+      }
